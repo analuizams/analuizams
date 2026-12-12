@@ -1,36 +1,15 @@
-[🇺🇸 Read in English](./README.md)
+[English](./README.md)
 
-## Ana Luiza Machado Salgado 👩‍💻
+# Oi, sou a Ana Luiza
 
-**Desenvolvedora Full-Stack**  
-📍 Belo Horizonte, Brasil  
-📫 [analuizamsalgado@gmail.com](mailto:analuizamsalgado@gmail.com) | [LinkedIn](https://www.linkedin.com/in/analuizamsalgado) | [GitHub](https://github.com/analuizams)
+Engenheira de software na **DigAÍ** · Belo Horizonte, Brasil
 
----
+Desenvolvo produtos full-stack com TypeScript e trabalho com agentes conversacionais, busca de talentos e entrevistas por IA. Gosto de investigar o que acontece quando um modelo falha. Como detectar uma transcrição que entrou em repetição? Quando um agente deve passar a conversa para uma pessoa?
 
-### 👋 Sobre mim
+Trabalho com **React, Next.js, Node.js, NestJS e PostgreSQL**. A maior parte do código que desenvolvo em produção está em repositórios privados.
 
-Desenvolvedora full-stack com mais de 4 anos de experiência em startups, com foco na criação de aplicações web escaláveis e responsivas, priorizando performance e experiência do usuário. Atuo principalmente com TypeScript, Node.js, React, Angular e NestJS. Tenho experiência com testes automatizados, arquitetura de sistemas e colaboração com times multidisciplinares.
+### Do código à conversa
 
-Sou formada em Arquitetura e Urbanismo pela UFOP e concluí o curso de Desenvolvimento Web da Trybe, com mais de 1500 horas de formação prática em engenharia de software.
+Conduzo discussões técnicas e negociações com fornecedores de tecnologia em português e inglês. Em 2026, apresentei a DigAÍ no AWS re:Invent, em Las Vegas, onde nossa equipe conquistou o primeiro lugar e o voto do público no AWS × NVIDIA Startup Pitch Showcase.
 
----
-
-### 🚀 Tecnologias e Ferramentas
-
-**Linguagens:** TypeScript, JavaScript, SQL  
-**Frontend:** React, Angular, Redux, Tailwind CSS, HTML5, CSS3  
-**Backend:** Node.js, NestJS, Express, APIs REST  
-**Bancos de dados:** MySQL (relacional), MongoDB (NoSQL)  
-**Testes:** Jest, Testing Library  
-**Infraestrutura:** Docker, Git, Redis, RabbitMQ, Postman  
-**Outros:** Figma, Trello, Slack, Styled-components, Photoshop
-
----
-
-### 📌 No que tenho trabalhado
-
-Grande parte dos projetos em que atuei estão em repositórios privados e ambientes de produção das startups onde trabalhei.  
-Mesmo assim, pretendo compartilhar em breve alguns exemplos públicos por aqui.
-
-Se quiser saber mais sobre minha trajetória ou trocar uma ideia, é só me chamar no [LinkedIn](https://linkedin.com/in/analuizamsalgado). Vai ser um prazer conversar! 😊
+[LinkedIn](https://www.linkedin.com/in/analuizamsalgado/) · [E-mail](mailto:analuizamsalgado@gmail.com)
