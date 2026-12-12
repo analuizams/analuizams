@@ -12,4 +12,4 @@ I work across **React, Next.js, Node.js, NestJS and PostgreSQL**. Most of my pro
 
 I lead technical discussions and negotiations with technology vendors in English and Portuguese. In 2026, I presented DigAÍ at AWS re:Invent in Las Vegas, where our team won first place and the audience vote at the AWS × NVIDIA Startup Pitch Showcase.
 
-[LinkedIn](https://www.linkedin.com/in/analuizamsalgado/) · [Email](mailto:analuizamsalgado@gmail.com)
+[Try the interactive transcription demo](https://analuizams.github.io/#demo) · [LinkedIn](https://www.linkedin.com/in/analuizamsalgado/) · [Email](mailto:analuizamsalgado@gmail.com)
