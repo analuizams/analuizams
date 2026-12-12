@@ -1,37 +1,15 @@
-[🇧🇷 Read in Portuguese](./README-pt.md)
+[Português](./README-pt.md)
 
-## Ana Luiza Machado Salgado 👩‍💻
+# Hi, I'm Ana Luiza
 
-**Full-Stack Developer**  
-📍 Belo Horizonte, Brazil  
-📫 [analuizamsalgado@gmail.com](mailto:analuizamsalgado@gmail.com) | [LinkedIn](https://www.linkedin.com/in/analuizamsalgado) | [GitHub](https://github.com/analuizams)
+Software engineer at **DigAÍ** · Belo Horizonte, Brazil
 
----
+I build full-stack products with TypeScript and work on conversational agents, candidate search and AI interviews. I’m particularly interested in what happens when a model gets stuck. How do we detect a repeating transcript? When should an agent hand a conversation over to a person?
 
-### 👋 About me
+I work across **React, Next.js, Node.js, NestJS and PostgreSQL**. Most of my production work lives in private repositories.
 
-I'm a full-stack developer with over 4 years of experience working in startups, focused on building scalable and responsive web applications with performance and user experience in mind. My main stack includes TypeScript, Node.js, React, Angular, and NestJS. I also work with automated testing, system architecture, and cross-functional team collaboration.
+### From code to conversation
 
-I have a degree in Architecture and Urban Planning from UFOP and completed a full-stack development program at Trybe with 1500+ hours of hands-on training in software engineering.
+I lead technical discussions and negotiations with technology vendors in English and Portuguese. In 2026, I presented DigAÍ at AWS re:Invent in Las Vegas, where our team won first place and the audience vote at the AWS × NVIDIA Startup Pitch Showcase.
 
----
-
-### 🚀 Technologies & Tools
-
-**Languages:** TypeScript, JavaScript, SQL  
-**Frontend:** React, Angular, Redux, Tailwind CSS, HTML5, CSS3  
-**Backend:** Node.js, NestJS, Express, RESTful APIs  
-**Databases:** MySQL (relational), MongoDB (NoSQL)  
-**Testing:** Jest, Testing Library  
-**Infrastructure:** Docker, Git, Redis, RabbitMQ, Postman  
-**Others:** Figma, Trello, Slack, Styled-components, Photoshop
-
----
-
-### 📌 What I've been working on
-
-Most of my work lives in private repositories and production environments of the startups I've been part of.  
-Still, I'm planning to share a few demo projects here soon.  
-
-If you'd like to know more about my experience, feel free to [reach out on LinkedIn](https://linkedin.com/in/analuizamsalgado). I'm always happy to chat! 😊
-
+[LinkedIn](https://www.linkedin.com/in/analuizamsalgado/) · [Email](mailto:analuizamsalgado@gmail.com)
